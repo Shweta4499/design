@@ -1,0 +1,61 @@
+{
+  "decorativeFinishes": [
+    {
+          "isBase": true,
+
+      "d": 
+      "M98.99999-51L98.99999-49.75 100-49.75 100-10.06728 95-13.7 71.22359 3.5746 80.30537 31.5254 100 31.5254 100 50.25 0 50.25 0-49.75 1-49.75 1-51z",
+      "texture": null,
+      "baseTransform": {
+        "position": { "x":0, "y": 0, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "scale": { "x": 0.2, "y": 0.2, "z": 1 }
+      },
+      "depth": 1
+    },
+    {
+      "d":
+"M 49.3800265575 -90.6981144141 L 94.0200265575 -47.2981144141 L 50.6200265575 -2.6581144141 L 5.9800265575 -46.0581144141 z",
+      "decorationType": "emboss",
+      "depth":0.1,
+
+      "logoTransform": {
+        "position": { "x":11, "y": 5, "z":0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "scale": { "x": 0.05, "y": 0.05, "z": 1 }
+      },
+
+      "decal": {
+        
+        "decalPath": "/decal/d.svg",
+        "position": { "x": 13, "y": 7, "z": 0 },
+        "rotation": { "x":0, "y": 0, "z": 0 },
+        "scale": { "x": 10, "y": 8, "z": 0.2 },
+        "metalColor": "copper"
+
+      }
+    },
+    
+    {
+    "d" :
+"M 49.3800265575 -90.6981144141 L 94.0200265575 -47.2981144141 L 50.6200265575 -2.6581144141 L 5.9800265575 -46.0581144141 z",
+      "decorationType": "deboss+metallic",
+      "depth": 0.5,
+      "logoTransform": {
+        "position": { "x": 1, "y": 5, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "scale": { "x": 0.05, "y": 0.05, "z": 1 }
+      },
+      "decal": {
+        "decalPath": "/decal/d.svg",
+        "position": { "x": 3, "y":7, "z": 0 },
+        "rotation": { "x": 0, "y": 0, "z": 0 },
+        "scale": { "x": 10, "y": 10, "z": 0},
+        "metalColor": "copper"
+      }
+      
+    }
+    
+
+  ]
+}
